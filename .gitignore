@@ -1,0 +1,7 @@
+yolov7/
+testset/
+demo_output/
+*.pt
+*.avi
+.ipynb_checkpoints/
+__pycache__/
